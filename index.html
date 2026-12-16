@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GyaanHub – Online Learning Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#home" class="logo">Gyaan<span>Hub</span></a>
+    <nav class="nav" id="nav"></nav>
+  </header>
+
+  <main class="container">
+
+    <!-- HOME: course catalog -->
+    <section id="view-home" class="view">
+      <div class="hero">
+        <h1>Learn web development, one lesson at a time.</h1>
+        <p>Enroll in a course, finish the lessons and track your progress.</p>
+      </div>
+      <div class="toolbar">
+        <input id="searchInput" type="search" placeholder="Search courses…" aria-label="Search courses">
+        <select id="levelSelect" aria-label="Level">
+          <option value="all">All levels</option>
+          <option>Beginner</option>
+          <option>Intermediate</option>
+          <option>Advanced</option>
+        </select>
+      </div>
+      <div id="courseGrid" class="course-grid"></div>
+    </section>
+
+    <!-- COURSE DETAIL -->
+    <section id="view-course" class="view" hidden></section>
+
+    <!-- STUDENT DASHBOARD -->
+    <section id="view-dashboard" class="view" hidden></section>
+
+    <!-- LOGIN -->
+    <section id="view-login" class="view" hidden>
+      <form id="loginForm" class="auth-card" novalidate>
+        <h2>Welcome back</h2>
+        <label for="lEmail">Email</label>
+        <input id="lEmail" type="email" placeholder="you@example.com" autocomplete="email">
+        <small class="error" id="lEmailErr"></small>
+        <label for="lPass">Password</label>
+        <input id="lPass" type="password" placeholder="Your password" autocomplete="current-password">
+        <small class="error" id="lPassErr"></small>
+        <button type="submit" class="btn btn-block">Log in</button>
+        <p class="muted center">New here? <a href="#signup" class="link">Create an account</a></p>
+      </form>
+    </section>
+
+    <!-- SIGN UP -->
+    <section id="view-signup" class="view" hidden>
+      <form id="signupForm" class="auth-card" novalidate>
+        <h2>Create your account</h2>
+        <label for="sName">Full name</label>
+        <input id="sName" type="text" placeholder="Your name" autocomplete="name">
+        <small class="error" id="sNameErr"></small>
+        <label for="sEmail">Email</label>
+        <input id="sEmail" type="email" placeholder="you@example.com" autocomplete="email">
+        <small class="error" id="sEmailErr"></small>
+        <label for="sPass">Password</label>
+        <input id="sPass" type="password" placeholder="At least 6 characters" autocomplete="new-password">
+        <small class="error" id="sPassErr"></small>
+        <label for="sPass2">Confirm password</label>
+        <input id="sPass2" type="password" placeholder="Repeat password" autocomplete="new-password">
+        <small class="error" id="sPass2Err"></small>
+        <button type="submit" class="btn btn-block">Sign up</button>
+        <p class="muted center">Already registered? <a href="#login" class="link">Log in</a></p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> GyaanHub. Made as Task 6 – Online Learning Platform.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
